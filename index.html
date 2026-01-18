@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Radio</title>
+    <style>
+        body { 
+            background: #111; 
+            color: white; 
+            font-family: sans-serif; 
+            display: flex; 
+            flex-direction: column;
+            align-items: center; 
+            justify-content: center; 
+            height: 100vh; 
+            margin: 0; 
+        }
+        .radio-card {
+            background: #222;
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            border: 1px solid #444;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="radio-card">
+        <h2 style="color: #e81e4d;">● ON AIR</h2>
+        <p>Listening to My Private Broadcast</p>
+
+        <div data-type="newStreamPlayer" data-publicToken="e7815386-1577-4c5f-b272-75b9c71f1621" data-theme="dark" data-color="e81e4d" data-channelId="" data-rendered="false" class="cstrEmbed">
+            <a href="https://www.caster.fm">Shoutcast Hosting</a> 
+            <a href="https://www.caster.fm">Stream Hosting</a> 
+            <a href="https://www.caster.fm">Radio Server Hosting</a>
+        </div>
+        <script src="https://cdn.cloud.caster.fm/widgets/embed.js"></script>
+        </div>
+
+</body>
+</html>
